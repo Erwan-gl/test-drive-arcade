@@ -1,4 +1,4 @@
-/* Test Drive Grand Prix
+/* Drive Grand Prix - Digital Platforms
  * To add a round: push one object onto SESSIONS with a `line` livery (l1-l4) and a `games` list.
  * Game types: "quiz" (pick an answer; distractors from other answers, a fixed `buckets` list or `opts`)
  *             "sequence" (put shuffled steps in grid order)
@@ -318,36 +318,144 @@ const SESSIONS = [
   {
     id: "linkedin",
     line: "l5",
-    short: "LinkedIn: SEO to GEO",
-    date: "Session 5",
-    title: "LinkedIn in the Era of LLMs: from SEO to GEO",
-    speaker: "Platform partner · Cindy Leong, LinkedIn",
-    blurb: "LinkedIn's programs and resources for agencies, and how brands get found when AI answers come before clicks. Built from the opening slides; more laps arrive when the full deck is posted.",
+    short: "LinkedIn: Connect & Influence",
+    date: "13 Nov",
+    title: "Connect & Influence Through LinkedIn",
+    speaker: "Platform partner · Cindy Leong, LinkedIn Marketing Solutions",
+    blurb: "The LinkedIn ecosystem, audience strategy for B2B and high-consideration B2C, and how to get your brand found, cited and chosen by AI.",
     games: [
       {
-        id: "geo", type: "quiz", name: "SEO to GEO Sprint", rounds: 10,
-        how: "LinkedIn facts from the session, plus the SEO, GEO and LinkedIn Ads laps from earlier rounds. Number keys answer fast.",
-        kicker: "LinkedIn & GEO",
+        id: "graph", type: "quiz", name: "Economic Graph", rounds: 10,
+        how: "Guess the number. Every figure comes from Cindy's deck: the members, the buyers and the AI search data.",
+        kicker: "Guess the number",
         items: [
-          { q: "How many members does LinkedIn have worldwide?", a: "More than 1 billion", opts: ["About 300 million", "About 600 million", "More than 1 billion", "About 3 billion"], why: "The world's largest professional network, per the session deck." },
-          { q: "Which executives does the deck say are on LinkedIn?", a: "Executives from every Fortune 500 company", opts: ["Executives from every Fortune 500 company", "Half of the Fortune 500", "Mostly start-up founders", "Only tech executives"], why: "That reach is why B2B brands treat LinkedIn as a core platform." },
-          { q: "LinkedIn's revenue comes from Talent, Marketing and Sales Solutions, plus…", a: "Premium Subscriptions", opts: ["Premium Subscriptions", "Retail media", "Hardware sales", "In-app payments"], why: "A diversified model across four revenue lines." },
-          { q: "Which LinkedIn revenue line sells ads and campaigns to brands?", a: "Marketing Solutions", opts: ["Talent Solutions", "Marketing Solutions", "Sales Solutions", "Premium Subscriptions"], why: "Talent Solutions serves recruiters; Sales Solutions serves sales teams." },
-          { q: "Where is LinkedIn headquartered?", a: "Silicon Valley", opts: ["Singapore", "Dublin", "Silicon Valley", "New York"], why: "With offices across the globe, including the APAC team in Singapore." },
-          { q: "Complete LinkedIn's mission: it connects the world's professionals to make them more…", a: "productive and successful", opts: ["productive and successful", "visible and famous", "connected and informed", "employable and mobile"], why: "The opening line of the speaker slide." },
-          { q: "Cindy Leong's role at LinkedIn", a: "Head of Scaled Agency Development, APAC", opts: ["Head of Scaled Agency Development, APAC", "Global Head of SEO", "Head of Talent Solutions, Europe", "Creator Partnerships Lead, SEA"], why: "She leads the Scaled Agency team across Asia-Pacific." },
-          { q: "Which agencies does Cindy's team focus on empowering?", a: "Independent agencies", opts: ["Independent agencies", "Holding-company networks", "Brands' in-house teams", "Creator talent agencies"], why: "Scaled programs build independent agencies' capabilities on LinkedIn." },
-          { q: "How does LinkedIn drive value for clients in this model?", a: "Tailored support and resources for their agencies", opts: ["Tailored support and resources for their agencies", "Selling ads to clients directly only", "Paying agencies a commission per click", "Running clients' organic pages for them"], why: "Better-equipped agencies run better campaigns for their clients." },
-          { q: "SEO gets you ranked. What does GEO aim for?", a: "Being cited in AI-generated answers", opts: ["Being cited in AI-generated answers", "Ranking for geographic keywords", "Geo-targeting ads by city", "More backlinks"], why: "Recap from R01: clear answers, FAQs and structured data help AI tools cite you." },
-          { q: "When Google shows an AI summary, how often do users click a result (vs 15% without)?", a: "8%", opts: ["2%", "8%", "12%", "21%"], why: "Recap from R01 (Pew, 2025). Answers come before clicks, so brands compete to be cited." },
-          { q: "Which metric family tracks how often ChatGPT names your brand?", a: "AI Visibility", opts: ["Awareness", "Engagement", "AI Visibility", "Competitive"], why: "Recap from R01: share of AI answers, AI referral traffic and AI sentiment." },
-          { q: "Which LinkedIn ad format promotes your employees' own posts?", a: "Thought Leader Ads", opts: ["Thought Leader Ads", "Spark Ads", "Lead Gen Forms", "Promoted Posts"], why: "Recap from R03. Spark Ads are TikTok's creator version." },
-          { q: "Which LinkedIn tool captures leads without people leaving the site?", a: "Lead Gen Forms", opts: ["Lead Gen Forms", "Accelerate", "Advantage+", "Demand Gen"], why: "Recap from R03: forms prefill from the member's profile." },
-          { q: "What is LinkedIn Accelerate?", a: "An AI tool that builds and auto-optimises campaigns", opts: ["An AI tool that builds and auto-optimises campaigns", "A premium subscription for job seekers", "A creator fund", "An SEO plugin"], why: "Recap from R03: LinkedIn's AI campaign builder." },
-          { q: "What is LinkedIn's targeting edge over other social platforms?", a: "Job title, industry and company size", opts: ["Job title, industry and company size", "Purchase history", "Location check-ins", "Music taste"], why: "Recap from R03: professional targeting." }
+          { q: "LinkedIn members worldwide", a: "1.3B+", opts: ["400M", "800M", "1.3B+", "3B"], why: "Up from under 400M before 2017 and 400M–800M before 2022, growing double digits year on year." },
+          { q: "LinkedIn members in Singapore", a: "5.5M", opts: ["1.2M", "3.1M", "5.5M", "9.8M"], why: "Part of 427M+ members in APAC. India has 210M." },
+          { q: "LinkedIn members across APAC", a: "427M+", opts: ["95M+", "210M+", "427M+", "900M+"], why: "India 210M, China 59M, Indonesia 45M, Australia 19M, Japan 6.1M, Singapore 5.5M." },
+          { q: "How fast LinkedIn gains members", a: "3 every second", opts: ["1 every minute", "1 every second", "3 every second", "50 every second"], why: "+3 members every second." },
+          { q: "Decision-makers on LinkedIn", a: "130M+", opts: ["14M+", "40M+", "130M+", "600M+"], why: "Plus 14M+ C-suite executives and 71M companies." },
+          { q: "Verified member profiles", a: "100M", opts: ["10M", "100M", "500M", "1.3B"], why: "Verified identity is one of LinkedIn's trust signals." },
+          { q: "LinkedIn's brand safety score", a: "> 99%", opts: ["> 80%", "> 90%", "> 95%", "> 99%"], why: "DoubleVerify, January–June 2025." },
+          { q: "Gen Z's share of LinkedIn's global member base", a: "~17%", opts: ["~5%", "~17%", "~35%", "~50%"], why: "Gen Z is the fastest-growing professional group: +45% in two years." },
+          { q: "Average age of a B2B buying group", a: "39.6 years", opts: ["31.2 years", "39.6 years", "46.0 years", "52.4 years"], why: "Millennials are 44% of final decision-makers." },
+          { q: "Average length of a B2B buying journey", a: "10.1 months", opts: ["3 weeks", "2.5 months", "10.1 months", "2 years"], why: "2025 B2B Buyer Experience report." },
+          { q: "B2B buyers who purchase from their “Day One” list", a: "92%", opts: ["41%", "63%", "78%", "92%"], why: "86% start with a Day One list, which holds 3 brands on average." },
+          { q: "Share of deals lost to indecision, not competition", a: "40–60%", opts: ["5–10%", "15–20%", "40–60%", "80–90%"], why: "Buying groups average 6 people in SMB and 20+ in enterprise." },
+          { q: "AI-assisted searches that end without a single click", a: "83%", opts: ["23%", "47%", "65%", "83%"], why: "Similarweb, 2025. Being cited matters more than ranking." },
+          { q: "Buying groups that use ChatGPT, Gemini or other LLMs before talking to sales", a: "94%", opts: ["34%", "58%", "76%", "94%"], why: "And B2B buyers adopt AI search 3x faster than consumers." },
+          { q: "LinkedIn's rank among the most cited domains in AI search", a: "#2", opts: ["#1", "#2", "#7", "#15"], why: "And the #1 most cited source for professional queries." },
+          { q: "How many more AI citations long-form LinkedIn articles earn than standard posts", a: "6.5x", opts: ["1.5x", "3x", "6.5x", "20x"], why: "Best practice: articles of 800–1,200 words, posts of 200–300." }
+        ]
+      },
+      {
+        id: "buyability", type: "quiz", name: "Buyability Rules", rounds: 10,
+        how: "The four rules of B2B audience strategy, plus the B2C angle. Pick the rule or the right answer.",
+        kicker: "Audience strategy",
+        items: [
+          { q: "Fear of Messing Up beats Fear of Missing Out. Which rule is this?", a: "Rule 1: Indecision is the enemy", opts: ["Rule 1: Indecision is the enemy", "Rule 2: Sell buyability, not capability", "Rule 3: Reach the hidden buyers", "Rule 4: Let your customers sell for you"], why: "40% of deals get stuck because the buying group cannot agree (Forrester)." },
+          { q: "3 of the 5 decision drivers are about group dynamics, not price or features. Which rule?", a: "Rule 2: Sell buyability, not capability", opts: ["Rule 1: Indecision is the enemy", "Rule 2: Sell buyability, not capability", "Rule 3: Reach the hidden buyers", "Rule 4: Let your customers sell for you"], why: "Top job to be done: feeling you could defend the decision if it went wrong." },
+          { q: "Vendors are 20x more likely to be bought when the whole buying group knows them. Which rule?", a: "Rule 3: Reach the hidden buyers", opts: ["Rule 1: Indecision is the enemy", "Rule 2: Sell buyability, not capability", "Rule 3: Reach the hidden buyers", "Rule 4: Let your customers sell for you"], why: "Being known by experts only is not enough (LinkedIn, Bain & Company)." },
+          { q: "Once vendors are shortlisted, peer voices decide who gets bought. Which rule?", a: "Rule 4: Let your customers sell for you", opts: ["Rule 1: Indecision is the enemy", "Rule 2: Sell buyability, not capability", "Rule 3: Reach the hidden buyers", "Rule 4: Let your customers sell for you"], why: "Previous success and heavy recommendation beat a better product or a lower price." },
+          { q: "What was the top “job to be done” for B2B buyers?", a: "Feeling they could defend the decision if it went wrong", opts: ["Feeling they could defend the decision if it went wrong", "Getting the lowest price", "Getting the most features", "Buying from the newest vendor"], why: "It scored 34%, ahead of confidence it would do the job." },
+          { q: "Share of purchases that went to vendors known by only a few decision-makers", a: "4%", opts: ["4%", "19%", "33%", "52%"], why: "81% of buyers buy the brand they knew from day one." },
+          { q: "What do Millennial and Gen Z buyers expect from B2B brands?", a: "Ungated content, video and AI transparency", opts: ["Ungated content, video and AI transparency", "Long sales calls and PDFs", "Cold email sequences", "Trade-show booths"], why: "93% of them are dissatisfied with traditional buying cycles." },
+          { q: "Share of members who say they now share more of themselves on LinkedIn, including life moments and aspirations", a: "75%", opts: ["25%", "40%", "60%", "75%"], why: "Why LinkedIn works for high-consideration B2C, not only B2B." },
+          { q: "How often does someone add a new role on LinkedIn?", a: "Every 90 minutes", opts: ["Every 90 seconds", "Every 90 minutes", "Every day", "Every week"], why: "And 20 promotions are celebrated every hour." },
+          { q: "Share of HNW and UHNW members who are senior decision-makers (CXO+, VP+)", a: "85%", opts: ["15%", "45%", "65%", "85%"], why: "HNW: $1M–$10M in investable assets. UHNW: $10M+." },
+          { q: "Which audiences are only available through a LinkedIn rep?", a: "High-value custom segments, like Affinity for Luxury Goods or CEO Network", opts: ["High-value custom segments, like Affinity for Luxury Goods or CEO Network", "Job title targeting", "Company size targeting", "Location targeting"], why: "Job title, seniority, company and location are standard first-party targeting." },
+          { q: "What makes LinkedIn's targeting “premium first-party data”?", a: "Members' own job title, company, skills and seniority", opts: ["Members' own job title, company, skills and seniority", "Third-party cookies", "Purchase history from retailers", "Phone location data"], why: "Plus account, contact, retargeting and predictive audiences." }
+        ]
+      },
+      {
+        id: "loop", type: "sequence", name: "Citation Loop",
+        how: "Tap each sequence into grid order: how AI answers, how paid powers citations, how LinkedIn evolved and the LLM discovery playbook.",
+        puzzles: [
+          {
+            title: "How an AI engine builds an answer",
+            steps: [
+              "See: AI engines pull information from high-authority sources into the context window",
+              "Think: relevant content is aggregated, filtered and structured for the model",
+              "Respond: the model writes an answer, citing a small set of trusted sources"
+            ],
+            why: "If AI can't find you, it can't recommend you. It trusts Experience, Expertise, Authority and Trust."
+          },
+          {
+            title: "Paid amplification doesn't buy citations. It powers the loop that earns them.",
+            steps: [
+              "Paid amplification",
+              "Engagement and signals",
+              "LLM indexing",
+              "Recommendation",
+              "More discovery"
+            ],
+            why: "More discovery feeds the next round of paid amplification, so the loop keeps turning."
+          },
+          {
+            title: "The evolution of LinkedIn: from who you know to what you know",
+            steps: [
+              "Pre-2017: “The Job Site”, under 400M members",
+              "Pre-2022: “The Feed”, articles and live news with 75+ editors",
+              "2022 to today: “The Ecosystem”, creators, video and executive thought leadership, 1.3B+ members"
+            ],
+            why: "Today LinkedIn is the #2 most cited domain in AI search."
+          },
+          {
+            title: "Best practices to improve LLM discovery on LinkedIn",
+            steps: [
+              "Own high-intent buyer questions",
+              "Activate credible experts on those topics and questions",
+              "Turn winning topics into repeatable LinkedIn and owned-content systems"
+            ],
+            why: "You don't need virality to be cited. Relevance, clarity and expertise matter more than reach."
+          }
+        ]
+      },
+      {
+        id: "aivis", type: "quiz", name: "AI Visibility Playbook", rounds: 10,
+        how: "How to get found, cited and chosen by AI, and which LinkedIn ad format does what.",
+        kicker: "Get cited",
+        items: [
+          { q: "Share of LinkedIn's AI citations that come from individual creators rather than Company Pages", a: "75%", opts: ["25%", "40%", "60%", "75%"], why: "Company Pages make up the other 25%. Activate people, not only the brand." },
+          { q: "Do you need a big following to be cited by AI?", a: "No: 35% of citations came from members with under 10K followers", opts: ["No: 35% of citations came from members with under 10K followers", "Yes: only accounts above 100K are cited", "Yes: only Company Pages are cited", "Only paid posts are cited"], why: "40% came from members with 10K+ followers, 25% from Company Pages." },
+          { q: "Share of AI-cited content that is original", a: "72%", opts: ["22%", "48%", "72%", "95%"], why: "And 48% of it was published in the last 3 months. Fresh and original wins." },
+          { q: "Best posting rhythm for educational content", a: "2–3 times a week", opts: ["Once a month", "2–3 times a week", "5 times a day", "Only when going viral"], why: "Educational content is the crown jewel: AI cites new knowledge over opinions or personal updates." },
+          { q: "The trusted-voice target for amplification", a: "Posters with 3K+ followers and 10+ quality comments", opts: ["Posters with 3K+ followers and 10+ quality comments", "Any account with a blue check", "Only the CEO", "Accounts with 1M+ followers"], why: "Consider executives, employees, industry influencers, analysts and journalists." },
+          { q: "Which formats do top-cited articles favour?", a: "“Best X” lists, side-by-side comparisons and “how to choose” guides", opts: ["“Best X” lists, side-by-side comparisons and “how to choose” guides", "Personal updates and memes", "Gated PDFs", "Press releases only"], why: "92% use clear headings, 75% name companies or tools, 67% include hard data." },
+          { q: "How do you make video work for LLM visibility?", a: "Post natively, pair it with text, use real voices", opts: ["Post natively, pair it with text, use real voices", "Link out to YouTube", "Use stock footage with no text", "Keep videos under 3 seconds"], why: "Native video + text context + a credible human voice is the strongest signal." },
+          { q: "Organic page posts that perform well. Which paid format amplifies them?", a: "Boosted Organic", opts: ["Boosted Organic", "Thought Leader Ads", "Boosted Video", "Newsletter and Article Ads"], why: "Put paid behind posts that show expertise and strong engagement." },
+          { q: "Employee or executive thought leadership. Which paid format amplifies it?", a: "Thought Leader Ads", opts: ["Boosted Organic", "Thought Leader Ads", "Boosted Video", "Newsletter and Article Ads"], why: "Paid posts by individuals are more likely to appear in LLM answers." },
+          { q: "Long-form newsletters and articles. Which paid format amplifies them?", a: "Newsletter and Article Ads", opts: ["Boosted Organic", "Thought Leader Ads", "Boosted Video", "Newsletter and Article Ads"], why: "LLMs trust media sources and third-party sites like LinkedIn over company websites." },
+          { q: "Why boost organic video with paid?", a: "LLMs read engagement signals and caption data", opts: ["LLMs read engagement signals and caption data", "Paid video is always cited", "It removes the need for text", "It hides the ad label"], why: "Captions strengthen how the content is indexed and discovered." },
+          { q: "Which Sponsored Messaging format offers choose-your-path buttons like “Tell me more”?", a: "Conversation Ads", opts: ["Conversation Ads", "Message Ads", "Event Ads", "Carousel Ads"], why: "Message Ads send a single message with one call to action." },
+          { q: "Which LinkedIn format shows your video ad on a television screen?", a: "Connected TV Ads", opts: ["Connected TV Ads", "Video Ads", "Event Ads", "Single Image Ads"], why: "Also in the deck: Event, Video, Single Image, Carousel and Thought Leader Ads." },
+          { q: "Where can you learn LinkedIn advertising and get certified?", a: "LinkedIn Marketing Academy", opts: ["LinkedIn Marketing Academy", "LinkedIn Sales Navigator", "LinkedIn Talent Hub", "LinkedIn Premium"], why: "Guided learning paths plus LinkedIn-recognised certifications." },
+          { q: "Cindy Leong's role at LinkedIn", a: "Head of Scaled Agency Growth, APAC", opts: ["Head of Scaled Agency Growth, APAC", "Global Head of SEO", "Head of Talent Solutions, Europe", "Creator Partnerships Lead, SEA"], why: "Her team grows independent agencies' capabilities on LinkedIn Marketing Solutions." },
+          { q: "SEO gets you ranked. What does GEO aim for?", a: "Being cited in AI-generated answers", opts: ["Being cited in AI-generated answers", "Ranking for geographic keywords", "Geo-targeting ads by city", "More backlinks"], why: "Recap from R01: clear answers, FAQs and structured data help AI cite you." }
         ]
       }
     ]
+  },
+  {
+    id: "saatchi",
+    line: "l6",
+    short: "M&C Saatchi Singapore",
+    date: "TBC",
+    title: "M&C Saatchi Singapore",
+    speaker: "Guest session · M&C Saatchi Singapore",
+    blurb: "A guest session from the agency side. The games go live once the deck is shared.",
+    upcoming: true,
+    games: []
+  },
+  {
+    id: "tiktok",
+    line: "l7",
+    short: "TikTok",
+    date: "TBC",
+    title: "TikTok",
+    speaker: "Guest session · TikTok",
+    blurb: "A guest session from the platform side. The games go live once the deck is shared.",
+    upcoming: true,
+    games: []
   }
 ];
 
@@ -643,7 +751,7 @@ function nightBanner(slim, ...content) {
 
 const NEXT_STOP = { short: "Next round", date: "TBC" };
 const PTS = [25, 18, 15, 12, 10, 8, 6, 4, 2, 1];
-const SES_LABELS = { 1: ["Race"], 2: ["Quali", "Race"], 3: ["FP1", "Quali", "Race"] };
+const SES_LABELS = { 1: ["Race"], 2: ["Quali", "Race"], 3: ["FP1", "Quali", "Race"], 4: ["FP1", "FP2", "Quali", "Race"] };
 const FAST_MS = 6000;
 const reduceMotion = (() => { try { return matchMedia("(prefers-reduced-motion: reduce)").matches; } catch { return false; } })();
 
@@ -689,6 +797,147 @@ function runLights(g, onStep, onDone) {
 }
 const wave = () => h("span", { class: "wave", "aria-hidden": "true" }, Array.from({ length: 6 }, () => h("i")));
 
+/* ---------- driver identity ---------- */
+const numStr = (n) => String(n).padStart(2, "0");
+function getDriver() {
+  const d = store.get("driver", null) || {};
+  const code = String(d.code || "YOU").toUpperCase().replace(/[^A-Z]/g, "").slice(0, 3) || "YOU";
+  const num = Math.min(99, Math.max(1, parseInt(d.num, 10) || 1));
+  return { code, num };
+}
+function renderDriverChip() {
+  let chip = $("#driverChip");
+  if (!chip) {
+    chip = h("button", { id: "driverChip", class: "driver-chip", type: "button", "aria-expanded": "false", "aria-label": "Change your driver code and car number", onclick: toggleDriverForm });
+    const inner = $(".masthead-inner"); if (!inner) return;
+    inner.insertBefore(chip, $(".season"));
+  }
+  const d = getDriver();
+  chip.replaceChildren(h("span", { class: "dn" }, numStr(d.num)), h("span", { class: "dc" }, d.code), h("span", { class: "de", "aria-hidden": "true" }, "Edit"));
+}
+function closeDriverForm() { const f = $("#driverForm"); if (f) f.remove(); const c = $("#driverChip"); if (c) c.setAttribute("aria-expanded", "false"); }
+function toggleDriverForm() {
+  if ($("#driverForm")) return closeDriverForm();
+  const d = getDriver();
+  const code = h("input", { id: "drvCode", maxlength: "3", value: d.code, autocomplete: "off", spellcheck: "false" });
+  const num = h("input", { id: "drvNum", type: "number", min: "1", max: "99", value: String(d.num) });
+  const f = h("form", { id: "driverForm", class: "driver-form", onsubmit: (e) => {
+      e.preventDefault(); store.set("driver", { code: code.value, num: num.value }); closeDriverForm(); renderDriverChip(); if (current === "home") go("home");
+    } },
+    h("p", { class: "df-h" }, "Your driver"),
+    h("label", { for: "drvCode" }, "Code (3 letters)"), code,
+    h("label", { for: "drvNum" }, "Car number"), num,
+    h("div", { class: "actions" }, h("button", { class: "btn", type: "submit" }, "Save"), h("button", { class: "btn ghost", type: "button", onclick: closeDriverForm }, "Cancel")));
+  $(".masthead").append(f);
+  $("#driverChip").setAttribute("aria-expanded", "true");
+  code.focus(); code.select();
+}
+
+/* ---------- circuit map (home navigation) ---------- */
+const TRACK_D = "M 150 420 L 470 420 C 510 420 520 400 528 370 L 548 300 C 556 268 578 256 612 256 L 790 256 C 840 256 856 230 862 196 L 874 128 C 880 96 860 78 826 78 L 420 78 C 372 78 350 96 340 132 L 318 212 C 310 242 290 252 258 254 L 168 260 C 122 264 104 286 102 320 L 100 372 C 98 404 118 420 150 420 Z";
+function svgEl(tag, attrs = {}, ...kids) {
+  const el = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const [k, v] of Object.entries(attrs)) { if (k.startsWith("on")) el.addEventListener(k.slice(2), v); else el.setAttribute(k, v); }
+  kids.flat().forEach(k => k != null && el.append(k));
+  return el;
+}
+function circuitMap() {
+  const svg = svgEl("svg", { viewBox: "0 0 1000 500", class: "circuit", role: "group", "aria-label": "Circuit map: one turn per round" });
+  svg.append(
+    svgEl("defs", {}, svgEl("pattern", { id: "chq", width: "8", height: "8", patternUnits: "userSpaceOnUse" },
+      svgEl("rect", { width: "8", height: "8", class: "chq-a" }), svgEl("rect", { width: "4", height: "4", class: "chq-b" }), svgEl("rect", { x: "4", y: "4", width: "4", height: "4", class: "chq-b" }))),
+    svgEl("path", { d: "M 590 330 C 680 300 830 312 905 362 C 965 402 940 474 860 482 L 620 482 C 556 474 534 360 590 330 Z", class: "bay" }),
+    svgEl("text", { x: "772", y: "440", class: "map-label bay-label" }, "MARINA BAY"),
+    svgEl("circle", { cx: "948", cy: "176", r: "34", class: "flyer" }),
+    svgEl("circle", { cx: "948", cy: "176", r: "3", class: "flyer-hub" }),
+    svgEl("path", { d: "M 936 210 L 948 176 L 960 210", class: "flyer-leg" }),
+    svgEl("path", { d: TRACK_D, class: "trk trk-edge" }),
+    svgEl("path", { d: TRACK_D, class: "trk trk-kerb-w" }),
+    svgEl("path", { d: TRACK_D, class: "trk trk-kerb-r" }),
+    svgEl("path", { d: TRACK_D, class: "trk trk-asphalt" }),
+    svgEl("path", { d: TRACK_D, class: "trk trk-center" }),
+    svgEl("rect", { x: "196", y: "404", width: "12", height: "32", fill: "url(#chq)" }),
+    svgEl("text", { x: "202", y: "470", class: "map-label" }, "START / FINISH"),
+    svgEl("text", { x: "623", y: "52", class: "map-label drs-label" }, "DRS ZONE ›››"));
+  const ref = svgEl("path", { d: TRACK_D, class: "trk-ref" });
+  svg.append(ref);
+  const trail = svgEl("path", { class: "car-trail" });
+  const car = svgEl("g", { class: "car" }, svgEl("circle", { r: "11", class: "car-glow" }), svgEl("circle", { r: "6", class: "car-body" }));
+  const markers = svgEl("g", { class: "turns" });
+  svg.append(trail, markers, car);
+  const n = SESSIONS.length;
+  const fracs = SESSIONS.map((_, i) => .12 + .76 * (n > 1 ? i / (n - 1) : .5));
+  let L = 0, t = 0, last = 0, seen = false;
+  const pt = (f) => ref.getPointAtLength(((f % 1) + 1) % 1 * L);
+  function mount() {
+    L = ref.getTotalLength();
+    if (!L) return false;
+    SESSIONS.forEach((s, i) => {
+      const p = pt(fracs[i]), a = pt(fracs[i] - .004), b = pt(fracs[i] + .004);
+      let nx = -(b.y - a.y), ny = b.x - a.x; const m = Math.hypot(nx, ny) || 1; nx /= m; ny /= m;
+      if ((p.x - 490) * nx + (p.y - 250) * ny < 0) { nx = -nx; ny = -ny; }
+      const up = ny < -.3, down = ny > .3;
+      const lx = Math.max(110, Math.min(890, p.x + nx * (up || down ? 0 : 70)));
+      const ly = up ? p.y - 52 : down ? p.y + 50 : p.y - 4;
+      const py2 = up ? ly - 18 : ly + 18;
+      const best = s.games.reduce((acc, g) => acc + (bestOf(s, g)?.pts || 0), 0);
+      const grp = svgEl("g", { class: "turn" + (s.upcoming ? " upcoming" : ""), style: lineStyle(s), tabindex: "0", role: "link", "aria-label": `Turn ${i + 1}: ${s.title}, ${s.upcoming ? "coming soon" : best + " points"}`,
+        onclick: () => go(s.id), onkeydown: (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(s.id); } } },
+        svgEl("line", { x1: p.x, y1: p.y, x2: lx, y2: up ? ly + 6 : down ? ly - 16 : ly, class: "turn-tick" }),
+        svgEl("circle", { cx: p.x, cy: p.y, r: "17", class: "turn-dot" }),
+        svgEl("text", { x: p.x, y: p.y + 5, class: "turn-num" }, `T${i + 1}`),
+        svgEl("text", { x: lx, y: ly, class: "turn-label" }, s.short.split(":")[0]),
+        svgEl("text", { x: lx, y: py2, class: "turn-pts" }, `${roundNo(i)} · ${s.upcoming ? "soon" : best + " pts"}`));
+      markers.append(grp);
+    });
+    return true;
+  }
+  function frame(now) {
+    if (!svg.isConnected) { if (seen) return; return requestAnimationFrame(frame); }
+    if (!seen) { seen = true; if (!mount()) return; }
+    const dt = Math.min(.05, (now - (last || now)) / 1000); last = now;
+    if (!reduceMotion) t = (t + dt * .045) % 1;
+    const p = pt(t);
+    car.setAttribute("transform", `translate(${p.x.toFixed(1)} ${p.y.toFixed(1)})`);
+    let d = "";
+    for (let k = 0; k <= 18; k++) { const q = pt(t - k * .006); d += (k ? " L " : "M ") + q.x.toFixed(1) + " " + q.y.toFixed(1); }
+    trail.setAttribute("d", d);
+    [...markers.children].forEach((m, i) => { const dd = Math.abs(((t - fracs[i] + 1.5) % 1) - .5); m.classList.toggle("hot", dd < .02); });
+    if (!reduceMotion) requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+  return svg;
+}
+
+function standings() {
+  const d = getDriver();
+  let total = 0;
+  const rows = SESSIONS.map((s, i) => {
+    let pts = 0; s.games.forEach(g => { pts += bestOf(s, g)?.pts || 0; });
+    total += pts;
+    return { s, i, pts, max: s.games.length * 25 };
+  }).sort((a, b) => (a.s.upcoming - b.s.upcoming) || b.pts - a.pts || a.i - b.i);
+  return h("div", { class: "standings" },
+    h("div", { class: "st-driver" }, h("span", { class: "dn" }, numStr(d.num)), h("span", { class: "dc" }, d.code), h("span", { class: "st-total" }, `${total} pts`)),
+    h("div", { class: "st-head" }, h("span", {}, "Constructors"), h("span", {}, "Pts")),
+    rows.map((r, k) => h("button", { class: "st-row" + (r.s.upcoming ? " upcoming" : ""), style: lineStyle(r.s), onclick: () => go(r.s.id), "aria-label": r.s.upcoming ? `${r.s.title}: coming soon` : `${r.s.title}: ${r.pts} of ${r.max} points` },
+      h("span", { class: "st-pos" }, String(k + 1)), h("span", { class: "st-bar" }),
+      h("span", { class: "st-name" }, r.s.short),
+      r.s.upcoming ? h("span", { class: "st-pts soon" }, "Soon") : h("span", { class: "st-pts" }, String(r.pts), h("small", {}, `/${r.max}`)))),
+    h("p", { class: "st-note" }, "Each round is a team. It scores the points of your best result in each of its games."));
+}
+
+function podium(pos) {
+  const d = getDriver();
+  const step = (p) => h("div", { class: "step s" + p + (pos === p ? " you" : "") },
+    h("span", { class: "who" }, pos === p ? d.code : ""), h("span", { class: "pn" }, String(p)));
+  return h("div", { class: "podium-wrap" },
+    h("div", { class: "podium", role: "img", "aria-label": pos <= 3 ? `You finished on the podium, P${pos}` : `You finished P${pos}, off the podium` }, step(2), step(1), step(3)),
+    pos > 3 ? h("p", { class: "off-podium" }, `#${numStr(d.num)} ${d.code} crossed the line in P${pos}.`) : null,
+    pos <= 3 && !reduceMotion ? h("div", { class: "confetti", "aria-hidden": "true" },
+      Array.from({ length: 22 }, () => h("i", { style: `--x:${(Math.random() * 100).toFixed(1)}%;--d:${(Math.random() * 1.4).toFixed(2)}s;--r:${Math.floor(Math.random() * 360)}deg` }))) : null);
+}
+
 /* ---------- calendar ---------- */
 let current = "home";
 let keyHandler = null;
@@ -696,12 +945,12 @@ let keyHandler = null;
 function renderTabs() {
   $("#tabs").replaceChildren(
     roundTab("home", "STD", "Standings", "Season", "--line:var(--ink);--line-t:var(--ink);--on-line:var(--bg)"),
-    ...SESSIONS.map((s, i) => roundTab(s.id, roundNo(i), s.short, s.date, lineStyle(s))),
-    h("span", { class: "round future" }, h("span", { class: "rn" }, roundNo(SESSIONS.length)), h("span", { class: "lbl" }, NEXT_STOP.short), h("span", { class: "when" }, NEXT_STOP.date))
+    ...SESSIONS.map((s, i) => roundTab(s.id, roundNo(i), s.short, s.upcoming ? `${s.date} · soon` : s.date, lineStyle(s), s.upcoming)),
+    SESSIONS.some(s => s.upcoming) ? null : h("span", { class: "round future" }, h("span", { class: "rn" }, roundNo(SESSIONS.length)), h("span", { class: "lbl" }, NEXT_STOP.short), h("span", { class: "when" }, NEXT_STOP.date))
   );
 }
-function roundTab(id, rn, label, when, style) {
-  return h("button", { class: "round", role: "tab", "aria-selected": String(current === id), style, onclick: () => go(id) },
+function roundTab(id, rn, label, when, style, upcoming) {
+  return h("button", { class: "round" + (upcoming ? " upcoming" : ""), role: "tab", "aria-selected": String(current === id), style, onclick: () => go(id) },
     h("span", { class: "rn" }, rn), h("span", { class: "lbl" }, label), h("span", { class: "when" }, when));
 }
 
@@ -736,14 +985,17 @@ function renderHome() {
       h("div", {}, h("b", {}, `${finished}/${total}`), h("span", {}, "Races finished")),
       h("div", {}, h("b", {}, String(podiums)), h("span", {}, "Podiums")),
       h("div", {}, h("b", {}, String(SESSIONS.length)), h("span", {}, "Rounds"))),
+    h("div", { class: "paddock" },
+      h("div", { class: "map-card" }, h("p", { class: "map-h" }, "Circuit · tap a turn to race that round"), circuitMap()),
+      standings()),
     h("div", { class: "gp-grid" }, SESSIONS.map((s, i) =>
-      h("button", { class: "gp", style: lineStyle(s), onclick: () => go(s.id) },
+      h("button", { class: "gp" + (s.upcoming ? " upcoming" : ""), style: lineStyle(s), onclick: () => go(s.id) },
         h("span", { class: "bg-num", "aria-hidden": "true" }, String(i + 1)),
         h("span", { class: "meta" }, `${roundNo(i)} · ${s.date}`),
         h("h3", {}, s.title),
         h("span", { class: "who" }, s.speaker),
         h("p", {}, s.blurb),
-        h("div", { class: "schedule" }, s.games.map((g, gi) => {
+        s.upcoming ? h("p", { class: "soon-note" }, "Games unlock once the deck is shared.") : h("div", { class: "schedule" }, s.games.map((g, gi) => {
           const b = bestOf(s, g);
           return h("div", {},
             h("span", { class: "ses" }, sesLabel(s, gi).toUpperCase()),
@@ -760,6 +1012,20 @@ function renderHome() {
 /* ---------- round (race weekend) ---------- */
 function renderSession(s) {
   const idx = SESSIONS.indexOf(s);
+  if (!s.games.length) {
+    return h("section", { class: "panel", style: lineStyle(s) },
+      nightBanner(true,
+        h("div", { class: "panel-head" },
+          h("span", { class: "eyebrow" }, h("span", { class: "tag" }, roundNo(idx)), `${s.date} · ${s.speaker}`),
+          h("h1", {}, s.title),
+          h("p", {}, s.blurb))),
+      h("div", { class: "board garage" },
+        h("div", { class: "garage-door", "aria-hidden": "true" }),
+        h("div", { class: "garage-copy" },
+          h("p", { class: "garage-h" }, "Garage closed"),
+          h("p", {}, "The car is still in the garage. This round's games go live once the session deck is shared."),
+          h("div", { class: "actions" }, h("button", { class: "btn", onclick: () => go("home") }, "Back to standings")))));
+  }
   const saved = store.get("game:" + s.id, s.games[0].id);
   let game = s.games.find(g => g.id === saved) || s.games[0];
   const boardHost = h("div");
@@ -833,7 +1099,12 @@ function quizGame(s, g, onScore) {
 
   const lapEl = h("b"), posEl = h("b", {}, "P–"), clockEl = h("b", {}, "0:00.0"), drsVal = h("b", {}, "OFF");
   const drsEl = h("span", { class: "drs" }, "DRS", drsVal);
-  const tower = h("div", { class: "tower", "aria-label": "Timing" }, h("span", {}, "Lap", lapEl), h("span", {}, "Pos", posEl), h("span", {}, "Time", clockEl), drsEl);
+  const leds = Array.from({ length: 15 }, (_, k) => h("i", { class: "led " + (k < 5 ? "g" : k < 10 ? "r" : "b") }));
+  const drv = getDriver();
+  const tower = h("div", { class: "wheel", "aria-label": "Steering wheel display" },
+    h("div", { class: "revs", "aria-hidden": "true", title: "Shift lights: answer before they turn blue for a purple sector" }, leds),
+    h("div", { class: "wheel-screen" }, h("span", {}, "Lap", lapEl), h("span", {}, "Pos", posEl), h("span", {}, "Time", clockEl), drsEl),
+    h("div", { class: "wheel-id" }, h("span", { class: "dn" }, numStr(drv.num)), h("span", {}, drv.code)));
   const updTower = () => {
     lapEl.textContent = `${Math.min(i + 1, rounds)}/${rounds}`;
     posEl.textContent = results.length ? `P${posFor(score, results.length)}` : "P–";
@@ -844,6 +1115,11 @@ function quizGame(s, g, onScore) {
     if (!board.isConnected) { if (seen || done) clearInterval(iv); return; }
     seen = true;
     clockEl.textContent = fmt(elapsed + (answered || done ? 0 : performance.now() - qStart));
+    if (!answered && !done) {
+      const q = performance.now() - qStart, lit = Math.min(15, Math.floor(q / FAST_MS * 15));
+      leds.forEach((l, k) => l.classList.toggle("on", k < lit));
+      tower.classList.toggle("shift", q >= FAST_MS);
+    }
   }, 100);
 
   function optionsFor(item) {
@@ -860,6 +1136,7 @@ function quizGame(s, g, onScore) {
     const opts = optionsFor(item);
     answered = false;
     qStart = performance.now();
+    leds.forEach(l => l.classList.remove("on")); tower.classList.remove("shift");
     let radio = h("div");
     const actions = h("div", { class: "actions" }, h("span", { class: "hint" }, `Keys 1–${opts.length} to answer`));
     const buttons = opts.map((o, k) => h("button", { class: "choice", onclick: () => pick(k) }, h("span", { class: "key" }, String(k + 1)), h("span", {}, o)));
@@ -922,7 +1199,8 @@ function quizGame(s, g, onScore) {
             h("div", {}, h("dt", {}, "Race time"), h("dd", {}, fmt(elapsed))),
             h("div", {}, h("dt", {}, "Fastest lap"), h("dd", {}, fastest == null ? "–" : fmt(fastest))),
             h("div", {}, h("dt", {}, "Purple sectors"), h("dd", {}, String(purple))),
-            h("div", {}, h("dt", {}, "Best streak"), h("dd", {}, String(bestStreak))))),
+            h("div", {}, h("dt", {}, "Best streak"), h("dd", {}, String(bestStreak)))),
+          podium(pos)),
         h("p", { class: "verdict" }, verdict, " ", record === "best" ? h("span", { class: "pb" }, "New personal best") : record === "time" ? h("span", { class: "pb" }, "Faster on the same score") : null),
         misses.length ? h("p", { class: "review-h" }, "Laps to review") : null,
         misses.length ? h("ul", { class: "review" }, misses.map(m => h("li", {}, h("b", {}, m.a), m.q))) : null,
@@ -1006,7 +1284,8 @@ function sequenceGame(s, g, onScore) {
           h("dl", {},
             h("div", {}, h("dt", {}, "Score"), h("dd", {}, `${score}/${total}`)),
             h("div", {}, h("dt", {}, "Points"), h("dd", {}, String(pts))),
-            h("div", {}, h("dt", {}, "Race time"), h("dd", {}, fmt(time))))),
+            h("div", {}, h("dt", {}, "Race time"), h("dd", {}, fmt(time)))),
+          podium(pos)),
         h("p", { class: "verdict" }, score === total ? "Every step in its slot. Lights to flag." : "Each point is one step in the right slot.", " ",
           record === "best" ? h("span", { class: "pb" }, "New personal best") : record === "time" ? h("span", { class: "pb" }, "Faster on the same score") : null),
         h("div", { class: "actions" }, h("button", { class: "btn", onclick: () => board.replaceWith(raceStart(s, g, onScore)) }, "Race again"))));
@@ -1017,6 +1296,11 @@ function sequenceGame(s, g, onScore) {
 }
 
 /* ---------- boot ---------- */
-document.addEventListener("keydown", (e) => { if (keyHandler && !e.metaKey && !e.ctrlKey && !e.altKey) keyHandler(e); });
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && $("#driverForm")) { closeDriverForm(); return; }
+  if (e.target && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+  if (keyHandler && !e.metaKey && !e.ctrlKey && !e.altKey) keyHandler(e);
+});
+renderDriverChip();
 window.addEventListener("hashchange", () => { const id = location.hash.slice(1) || "home"; if (id !== current) go(id); });
 go(location.hash.slice(1) || store.get("tab", "home"));
